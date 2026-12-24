@@ -24,7 +24,7 @@ function mount(view) {
   f.dataset.page = page
   f.setAttribute('inert', '')
   f.setAttribute('aria-hidden', 'true')
-  f.src = page + '.html?preview'
+  f.src = page + '.html?preview&v=dfdb06dd7a00'
   f.style.transform = 'scale(' + view.offsetWidth / 1200 + ')'
   view.replaceChildren(f)
   resize.observe(view)
