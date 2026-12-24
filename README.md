@@ -14,6 +14,8 @@ This is the code behind [my portfolio](https://emonsarkerdev.github.io/). Open a
 | Websites | [Fairlatch](https://emonsarkerdev.github.io/realestate-fairlatch/) | Real estate website with a 3D town map, search, 3D floor plans with moving sunlight, cost calculators and visit booking. [Code](realestate-fairlatch) |
 | Websites | [Northspan](https://emonsarkerdev.github.io/corporate-northspan/) | Corporate website for an engineering company, with an animated opening scene, projects, services, open roles and a brief form. [Code](corporate-northspan) |
 | Websites | [Duskwell](https://emonsarkerdev.github.io/ecommerce-duskwell/) | Online lamp store with a room you can light, search and filters, basket and a three-step checkout. [Code](ecommerce-duskwell) |
+| AI tools | [Ask the Shop](https://huggingface.co/spaces/emondev/ask-the-shop) | AI assistant for online stores: answers from the store’s own rules, finds the right product and asks back when unsure. Runs in the browser. [Code](https://huggingface.co/spaces/emondev/ask-the-shop/tree/main) |
+| AI tools | [Clean Cut](https://huggingface.co/spaces/emondev/clean-cut) | Product photo tool: AI cuts out the product, adds a clean background and a soft shadow, and saves up to 40 photos in store sizes. [Code](https://huggingface.co/spaces/emondev/clean-cut/tree/main) |
 | Web apps | [Deckhand](https://emonsarkerdev.github.io/admin-deckhand/) | Admin panel for project teams: dashboard, project table, task board, draggable timeline, team workload and a theme picker. [Code](admin-deckhand) |
 | Web apps | [Ledgerly](https://emonsarkerdev.github.io/ledgerly/) | Billing for a small studio: invoices with a live preview, clients, expenses and yearly reports. [Code](ledgerly) |
 | Windows software | [Orbit Desktop](https://emonsarkerdev.github.io/#orbit) | A new desktop for Windows 11 with its own taskbar, clock, music player and themes |
@@ -23,7 +25,7 @@ This is the code behind [my portfolio](https://emonsarkerdev.github.io/). Open a
 | Android apps | [Orbit Link](https://emonsarkerdev.github.io/#orbitlink) | Puts your phone’s screen on your PC over home Wi-Fi |
 | Games | [ByteBari](https://emonsarkerdev.github.io/#bytebari) | Start an AI company in a rooftop room in Old Dhaka and grow it |
 
-The code for the websites and web apps is in this repository. The Windows programs, the Android app and the game are shown with screens and a description.
+The code for the websites and web apps is in this repository, and the AI tools are on [Hugging Face](https://huggingface.co/emondev). The Windows programs, the Android app and the game are shown with screens and a description.
 
 ## How the websites are built
 
