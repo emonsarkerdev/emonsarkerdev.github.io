@@ -139,7 +139,7 @@ function appointment(filename, title, start, end, details) {
     'VERSION:2.0',
     'PRODID:-//Emon//Portfolio//EN',
     'BEGIN:VEVENT',
-    'UID:' + id + '-' + date(start) + '@emonsarker591-creator.github.io',
+    'UID:' + id + '-' + date(start) + '@emonsarkerdev.github.io',
     'DTSTAMP:' + date(new Date()),
     'DTSTART:' + date(start),
     'DTEND:' + date(end),
