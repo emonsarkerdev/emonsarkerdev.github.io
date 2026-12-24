@@ -1,0 +1,9 @@
+/* Live websites section */
+.live-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 36px; }
+.live-card { color: inherit; text-decoration: none; display: block; }
+.live-card img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.live-card h3 { margin: 20px 0 8px; }
+.live-card p { margin: 0; color: var(--muted); max-width: 54ch; }
+.live-card:hover h3 { color: var(--blue); }
+.live-card:focus-visible { outline: 3px solid var(--blue); outline-offset: 6px; border-radius: 18px; }
+@media (max-width: 760px) { .live-grid { grid-template-columns: 1fr; } }

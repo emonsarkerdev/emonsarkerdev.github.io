@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emonsarker591-creator.github.io/sitemap.xml
