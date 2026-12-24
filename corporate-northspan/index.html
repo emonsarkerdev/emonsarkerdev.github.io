@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northspan: bridges, rail and ports</title>
+<meta name="description" content="Northspan plans and builds bridges, railways, tunnels and ports. A corporate website concept by Md Emon Sarker.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header id="head">
+  <a class="brand" href="#top" aria-label="Northspan home"><svg viewBox="0 0 54 30" aria-hidden="true"><path d="M1 26h52M14 26V3M40 26V3M14 4 2 25M14 4l12 21M40 4 28 25M40 4l12 21" fill="none" stroke="currentColor" stroke-width="3"/></svg>Northspan</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="#work">Projects</a><a href="#build">How we build</a><a href="#services">Services</a><a href="#careers">Careers</a><a href="#news">News</a><a class="cta" href="#contact">Discuss a project</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Introduction">
+    <canvas id="sky" role="img" aria-label="A cable-stayed bridge over a river. Traffic crosses it as the light changes from morning to night."></canvas>
+    <div class="hero-copy"><h1>We build<br>the way across</h1><p>Bridges, railways, tunnels and ports, from the first survey to the day they open.</p></div>
+    <div class="clock"><label for="hour">Move through the day <output id="time">18:06</output></label><input id="hour" type="range" min="5" max="23" step="0.05" value="18.1"></div>
+  </section>
+
+  <section class="intro band">
+    <h2 class="up">Most of our work disappears into someone’s morning commute. We think that is the best thing it can do.</h2>
+    <dl id="figures">
+      <div><dt>Kilometres of track laid</dt><dd data-n="1240">1,240</dd></div>
+      <div><dt>Bridges in daily use</dt><dd data-n="86">86</dd></div>
+      <div><dt>People on site and in the studio</dt><dd data-n="3100">3,100</dd></div>
+      <div><dt>Countries</dt><dd data-n="14">14</dd></div>
+    </dl>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="pin">
+      <div class="work-head"><h2 id="work-h">Projects</h2><div id="filters" role="group" aria-label="Filter projects"></div></div>
+      <div id="rail" tabindex="0" aria-label="Project list, scrolls sideways"></div>
+      <div class="prog"><i id="prog"></i></div>
+    </div>
+  </section>
+
+  <section id="build" aria-labelledby="build-h">
+    <div class="stick">
+      <svg id="site" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+      <div class="stage"><h2 id="build-h">How a bridge goes up</h2><ol id="steps"></ol></div>
+    </div>
+  </section>
+
+  <section id="services" class="band" aria-labelledby="serv-h">
+    <h2 id="serv-h" class="big up">What we do</h2>
+    <div id="serv"></div>
+  </section>
+
+  <section class="promise">
+    <div class="band">
+      <h2 class="big up">Nobody gets hurt for a deadline</h2>
+      <div class="cols"><p>Any person on any site can stop the work. They do not need a manager’s permission, and they do not have to be right.</p><p>Every stop is written up the same day and read out at the next morning’s briefing, so the whole crew learns from it.</p><p>We publish our site record each quarter, including the months we would rather not talk about.</p></div>
+    </div>
+  </section>
+
+  <section id="careers" class="band" aria-labelledby="car-h">
+    <div class="split"><h2 id="car-h" class="big up">Open roles</h2><div class="selects"><label for="team">Team<select id="team"></select></label><label for="office">Office<select id="office"></select></label></div></div>
+    <div id="roles" aria-live="polite"></div>
+  </section>
+
+  <section id="news" class="band" aria-labelledby="news-h">
+    <h2 id="news-h" class="big up">News</h2>
+    <div class="news" id="stories"></div>
+  </section>
+
+  <section class="offices"><div class="band"><h2 class="big up">Our offices</h2><div id="offices"></div></div></section>
+
+  <section id="contact" class="band" aria-labelledby="con-h">
+    <div><h2 id="con-h" class="big up">Tell us what you need to cross</h2><p>Answer four questions and we will put them into a one-page brief you can keep.</p></div>
+    <form id="form" novalidate>
+      <fieldset><legend>What are you planning?</legend><div class="chips" id="kinds"></div></fieldset>
+      <label for="len">Rough length <output id="lenv">400 m</output></label><input id="len" type="range" min="50" max="3000" step="50" value="400">
+      <div class="two"><label for="who">Your name<input id="who" autocomplete="name" required></label><label for="mail">Email<input id="mail" type="email" autocomplete="email" required></label></div>
+      <label for="more">What should we know about the site?<textarea id="more" rows="3"></textarea></label>
+      <p id="err" role="alert"></p>
+      <button class="cta">Create my brief</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="band">
+    <div class="fcols">
+      <div><b>Projects</b><a href="#work">Bridges</a><a href="#work">Rail</a><a href="#work">Ports and water</a><a href="#work">Tunnels</a></div>
+      <div><b>Company</b><a href="#build">How we build</a><a href="#services">Services</a><a href="#news">News</a></div>
+      <div><b>Work with us</b><a href="#careers">Open roles</a><a href="#contact">Start a brief</a></div>
+      <div><b>About this site</b><p>Northspan is a made-up company. Its projects, people and figures are samples for a website concept by Md Emon Sarker.</p></div>
+    </div>
+    <div class="word" aria-hidden="true">Northspan</div>
+    <div class="fend"><span>© 2026 Md Emon Sarker</span><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+<dialog id="sheet" aria-labelledby="sheet-h"></dialog>
+<script src="main.js"></script>
+</body>
+</html>
