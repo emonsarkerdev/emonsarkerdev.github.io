@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarrowby: construction for towns</title>
+<meta name="description" content="A construction company website where a building rises as you scroll, with projects, a rough price calculator and a visit form. A concept by Md Emon Sarker.">
+<meta property="og:title" content="Tarrowby: construction for towns">
+<meta property="og:image" content="https://emonsarker591-creator.github.io/shots/tarrowby.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="../assets/Gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#rise">Skip to content</a>
+<header id="head"><a class="logo" href="#top"><i></i>Tarrowby</a>
+  <nav id="nav" aria-label="Main"><a href="#rise">How we build</a><a href="#do">Services</a><a href="#work">Projects</a><a href="#price">Rough price</a><a href="#ask">Questions</a></nav>
+  <a class="btn" href="#visit">Book a site visit</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h-h"><div id="slabs" role="img" aria-label="Two builders in yellow-green vests high on a steel frame above a town at sunrise"></div>
+    <div class="htext"><h1 id="h-h"><span><b>Built once.</b></span> <span><b>Used for a</b></span> <span><b>hundred years.</b></span></h1></div>
+    <div class="hbox"><p>We build schools, bridges and homes for towns, at a price that is fixed before we dig.</p><a class="btn dark" href="#price">Get a rough price</a></div>
+  </section>
+
+  <section class="facts wrap" aria-label="Tarrowby in numbers"><p id="facts">Since 1994 we have finished <b data-n="412">412</b> projects in <b data-n="38">38</b> towns. <b data-n="397">397</b> of them were ready on the day we promised.</p></section>
+
+  <section class="rise" id="rise" aria-labelledby="r-h"><div class="pin"><h2 id="r-h">Scroll to build a library</h2><div id="site"></div>
+    <div class="week" aria-hidden="true"><span>Week</span><b id="week">0</b></div>
+    <ol id="stages"></ol></div></section>
+
+  <section class="do" id="do" aria-labelledby="d-h"><div class="wrap"><h2 id="d-h">What we build</h2></div><div id="panels"></div></section>
+
+  <section class="work wrap" id="work" aria-labelledby="w-h"><div class="wtop"><h2 id="w-h">Finished, and in use</h2><div id="filter" role="group" aria-label="Show projects"></div></div><div id="grid" aria-live="polite"></div></section>
+
+  <section class="price" id="price" aria-labelledby="p-h"><div class="wrap pgrid"><div class="pask"><h2 id="p-h">A rough price in one minute</h2>
+      <fieldset><legend>What are you building?</legend><div class="chips" id="kinds"></div></fieldset>
+      <label class="size"><span>How big? <output id="s-out" for="size"></output></span><input type="range" id="size"></label>
+      <fieldset><legend>How should it be finished?</legend><div class="chips" id="levels"></div></fieldset></div>
+    <div class="pout" aria-live="polite"><p>You should plan for</p><strong id="cost"></strong><p id="when"></p><div id="bar"></div><small>This is a first guess, not an offer. Land, design and taxes come on top.</small><a class="btn" href="#visit" id="take">Talk about this price</a></div></div></section>
+
+  <section class="crew" aria-labelledby="c-h"><figure class="cpic"><img src="img/manager.webp" width="1024" height="1536" alt="Site manager Runa Okello in a white helmet and yellow-green vest" loading="lazy"></figure><div class="ctext"><h2 id="c-h">“If it is not safe at seven in the morning, nobody starts at seven.”</h2><p><b>Runa Okello</b>, site manager. Eleven years with us, and no serious accident on any of Runa’s sites.</p><ul><li>One site manager from first dig to keys</li><li>140 of our own people, and 22 apprentices</li><li>Site open to neighbours on the first Saturday of the month</li></ul></div></section>
+
+  <section class="ask wrap" id="ask" aria-labelledby="q-h"><h2 id="q-h">Good questions, straight answers</h2><div id="faq"></div></section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h"><div class="wrap vgrid"><div><h2 id="v-h">Show us the ground</h2><p>A site manager comes to you, walks the place and tells you what it would take. It costs nothing and takes an hour.</p><p class="place">Tarrowby<br>7 Kiln Lane, Port Ellin<br><a href="tel:+15550142">555 0142</a></p></div>
+    <form id="form"><label>Your name<input id="f-name" required autocomplete="name"></label><label>Phone<input id="f-tel" type="tel" required autocomplete="tel"></label><label class="full">Where is the site?<input id="f-where" required autocomplete="street-address"></label><label class="full">What should stand there?<textarea id="f-what" rows="3"></textarea></label><button class="btn dark">Ask for a visit</button><p id="note" role="status" tabindex="-1"></p></form></div></section>
+</main>
+
+<footer><div class="wrap foot"><a class="logo" href="#top"><i></i>Tarrowby</a><nav aria-label="Footer"><a href="#rise">How we build</a><a href="#do">Services</a><a href="#work">Projects</a><a href="#price">Rough price</a><a href="#visit">Site visit</a></nav><p>Tarrowby is a made-up company. Its projects, people, numbers and prices are samples, and the pictures were made with AI. Designed and built by Md Emon Sarker. <a href="../">See more work</a></p></div></footer>
+
+<dialog id="page" aria-labelledby="t-h"><button id="shut" aria-label="Close project"></button><article id="story"></article></dialog>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
