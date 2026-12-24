@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iva Marlo, product designer</title>
+<meta name="description" content="A personal portfolio website for a product designer, with scroll animations, project stories, prices and a brief that writes itself. A concept by Md Emon Sarker.">
+<meta property="og:title" content="Iva Marlo, product designer">
+<meta property="og:image" content="https://emonsarker591-creator.github.io/shots/ivamarlo.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="../assets/Anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/iva.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+<header id="head">
+  <a class="logo" href="#top" aria-label="Iva Marlo, back to top"><i></i></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#help">Prices</a><a href="#about">About</a><a class="hi" href="#hello">Say hello</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero" data-ink="dark" aria-labelledby="name">
+    <h1 id="name" aria-label="Iva Marlo"><span class="w1" aria-hidden="true"></span><span class="w2" aria-hidden="true"></span></h1>
+    <img id="iva" src="img/iva.webp" width="1024" height="1536" alt="Iva Marlo, smiling, in a blue work jacket with a pencil behind one ear" fetchpriority="high">
+    <div class="intro"><p>I design things you pick up every day.</p><a class="btn" href="#work">See the work</a></div>
+    <p class="free"><i></i><span>Free for new work from <span id="month"></span></span></p>
+  </section>
+
+  <section class="say" data-ink="dark" aria-label="Introduction"><p id="say"></p></section>
+
+  <section class="stage" id="work" aria-label="Selected work"><div class="pin" id="scenes"></div></section>
+
+  <section class="draw" id="draw" data-ink="dark" aria-labelledby="d-h"><div class="pin">
+    <div class="dtop"><h2 id="d-h">Line first, then metal</h2><p>Slide to see Pip turn from a pencil sketch into the kettle in the shop.</p></div>
+    <div class="cmp" id="cmp"><img src="img/pip.webp" width="1536" height="1024" alt="The finished green kettle" loading="lazy"><img class="sk" src="img/pip-sketch.webp" width="1536" height="1024" alt="Pencil sketch of the same kettle" loading="lazy"><input type="range" id="cut" min="0" max="100" step="1" value="8" aria-label="Move between sketch and finished kettle"><b aria-hidden="true"></b></div>
+  </div></section>
+
+  <section class="help" id="help" data-ink="dark" aria-labelledby="h-h"><div class="wrap hgrid"><div><h2 id="h-h">What I can do for you</h2><div id="list"></div></div><div class="hpic" id="hpic" aria-hidden="true"></div></div></section>
+
+  <section class="about" id="about" data-ink="light" aria-labelledby="a-h">
+    <figure class="wide"><img src="img/bench.webp" width="1536" height="1024" alt="Iva Marlo drawing a kettle at a wooden workbench" loading="lazy"></figure>
+    <div class="wrap agrid"><div><h2 id="a-h">I like objects that explain themselves</h2><p>If a thing needs a manual, I have not finished designing it. I work alone, with a model maker two days a week, and I take on four projects a year.</p><p>You talk to me from the first call to the first box off the line.</p></div><ol id="path"></ol></div>
+  </section>
+
+  <section class="said" data-ink="dark" aria-labelledby="s-h"><h2 id="s-h">What clients say</h2><div id="said"></div></section>
+
+  <section class="hello" id="hello" data-ink="light" aria-labelledby="c-h"><div class="wrap">
+    <h2 id="c-h">Tell me what you are making</h2>
+    <form id="form"><p class="mad">Hello Iva, I am <input id="f-name" required autocomplete="name" placeholder="your name" aria-label="Your name"> and I would like help with <select id="f-what" aria-label="Kind of help"></select>. It is for <input id="f-thing" required placeholder="a chair, a lamp, a tap" aria-label="What it is for">, I can spend about <output id="f-out" for="f-money"></output>, and I would like to start in <select id="f-when" aria-label="Start month"></select>. Write to me at <input id="f-mail" type="email" required autocomplete="email" placeholder="your email" aria-label="Your email">.</p>
+      <label class="money"><span>Budget</span><input type="range" id="f-money" min="400" max="40000" step="100" value="6500"></label>
+      <div class="acts"><button class="btn">Send it</button><button class="btn line" type="button" id="copy">Copy the text</button></div>
+      <p id="note" role="status" tabindex="-1"></p></form>
+  </div></section>
+</main>
+
+<footer data-ink="light"><div class="giant" id="giant" aria-hidden="true"></div><div class="wrap foot"><nav aria-label="Footer"><a href="#work">Work</a><a href="#help">Prices</a><a href="#about">About</a><a href="#hello">Say hello</a></nav><p>Iva Marlo is a made-up designer. The products, clients and prices are samples, and the pictures were made with AI. Designed and built by Md Emon Sarker. <a href="../">See more work</a></p></div></footer>
+
+<dialog id="page" aria-labelledby="p-h"><button id="shut" aria-label="Close project"></button><article id="story"></article></dialog>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
