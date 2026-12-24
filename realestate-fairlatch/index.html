@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fairlatch: homes in Port Arden</title>
+<meta name="description" content="Fairlatch is an estate agent website: find a home on a 3D town map, walk through its floor plan in real sunlight, work out the monthly cost and book a visit. A concept by Md Emon Sarker.">
+<meta property="og:title" content="Fairlatch: homes in Port Arden">
+<meta property="og:image" content="https://emonsarker591-creator.github.io/shots/fairlatch.jpg">
+<link rel="icon" href="../mark.png">
+<link rel="preload" href="../assets/Fraunces85.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../assets/DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#homes">Skip to the homes</a>
+<header id="head">
+  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 27V13L14 3l11 10v14z" fill="currentColor"/><circle cx="18.5" cy="18" r="2.2" fill="var(--dot,#ffd23f)"/></svg>Fairlatch</a>
+  <nav aria-label="Main"><a href="#homes">Homes</a><a href="#areas">Areas</a><a href="#sell">Sell</a><a href="#people">People</a></nav>
+  <button id="savedbtn" aria-pressed="false">Saved <b>0</b></button>
+</header>
+
+<main id="view">
+<div id="front">
+  <section class="hero" id="top" aria-label="Map of Port Arden">
+    <h1>The coloured ones are for sale</h1>
+    <div class="mapwrap" id="mapwrap"><div class="map" id="map"><img src="img/town.webp" width="2880" height="1800" alt="Port Arden from above: white houses, a lighthouse, and twelve homes painted in bright colours" fetchpriority="high"><div id="pins"></div></div></div>
+    <form class="search" id="search" aria-label="Find a home">
+      <label>Area<select id="f-area"><option value="">Anywhere</option></select></label>
+      <label>Kind of home<select id="f-type"><option value="">Any kind</option></select></label>
+      <div class="field" role="group" aria-label="Bedrooms, at least"><span>Bedrooms</span><div class="seg" id="f-beds"><button type="button" data-v="0" aria-pressed="true">Any</button><button type="button" data-v="2" aria-pressed="false">2+</button><button type="button" data-v="3" aria-pressed="false">3+</button><button type="button" data-v="4" aria-pressed="false">4+</button></div></div>
+      <label class="price">Up to <output id="maxv"></output><input type="range" id="f-max" min="300000" max="1200000" step="10000" value="1200000"></label>
+      <button class="btn" id="go">Show 12 homes</button>
+    </form>
+  </section>
+
+  <section class="wrap" id="homes" aria-labelledby="homes-h">
+    <div class="bar"><h2 id="homes-h" role="status">Twelve homes</h2><label class="sort">Sort by<select id="sort"><option value="">Our order</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="big">Most space</option><option value="m2">Best price per m²</option></select></label></div>
+    <div class="must" id="must" role="group" aria-label="Must have"></div>
+    <div id="grid"></div>
+  </section>
+
+  <section class="sun" id="sun" aria-labelledby="sun-h">
+    <div class="suntext"><h2 id="sun-h">See where the sun lands before you visit</h2><p>Every home here has a floor plan you can turn around. Move the clock and the light comes in through the real windows, at the real angle, for that street.</p><p id="sunpick" class="picks" role="group" aria-label="Choose a home"></p></div>
+    <div id="sunbox"></div>
+  </section>
+
+  <section class="wrap afford" id="afford" aria-labelledby="aff-h">
+    <h2 id="aff-h">With <span class="blank"><output id="a-depv"></output> saved</span> and <span class="blank"><output id="a-monv"></output> a month</span>, you can buy up to <b id="a-max"></b></h2>
+    <div class="sliders"><label>Saved for the deposit<input type="range" id="a-dep" min="20000" max="400000" step="5000" value="90000"></label><label>Comfortable each month<input type="range" id="a-mon" min="800" max="6000" step="50" value="2100"></label></div>
+    <p class="fine">At 4.4% over 30 years, before taxes and insurance.</p>
+    <div class="row" id="affrow"></div>
+  </section>
+
+  <section class="wrap" id="areas" aria-labelledby="areas-h"><h2 id="areas-h">Four corners of one small town</h2><div id="arealist"></div></section>
+
+  <section class="sell" id="sell" aria-labelledby="sell-h">
+    <div class="wrap">
+      <div><h2 id="sell-h">What would yours sell for?</h2>
+        <form id="value"><label>Area<select id="s-area"></select></label><label>Kind of home<select id="s-type"></select></label>
+          <label class="full">Size <output id="s-m2v"></output><input type="range" id="s-m2" min="40" max="320" step="5" value="110"></label>
+          <div class="field full" role="group" aria-label="Condition"><span>Condition</span><div class="seg" id="s-con"><button type="button" data-v=".86" aria-pressed="false">Needs work</button><button type="button" data-v="1" aria-pressed="true">Good</button><button type="button" data-v="1.1" aria-pressed="false">Just renovated</button></div></div></form></div>
+      <div class="result"><p>We would expect</p><strong id="s-out" role="status"></strong><div class="scale" id="s-scale" aria-hidden="true"></div><p id="s-why"></p>
+        <form id="ask"><label>Your email<input type="email" id="ask-mail" required autocomplete="email" placeholder="name@example.com"></label><button class="btn">Ask for a proper valuation</button><p class="note" role="status" id="ask-note"></p></form></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="people" aria-labelledby="people-h"><h2 id="people-h">Knock on any of these</h2><div id="doors"></div></section>
+
+  <section class="wrap faq" aria-labelledby="faq-h"><h2 id="faq-h">Asked at almost every visit</h2><div>
+    <details open><summary>What do I pay you as a buyer?</summary><p>Nothing. The seller pays our fee, 1.4% of the final price, on the day the keys change hands.</p></details>
+    <details><summary>How fast can I move in?</summary><p>Eight to twelve weeks is usual. An empty home with a buyer who has the loan ready can be done in five.</p></details>
+    <details><summary>Can I bring a builder to the visit?</summary><p>Please do. Tell us when you book and we will leave an hour instead of half an hour.</p></details>
+    <details><summary>What if someone offers more than me?</summary><p>We tell every bidder the number of offers, and you always get the chance to answer once. No bidding by text message at midnight.</p></details>
+    <details><summary>Is the sunlight in the floor plan accurate?</summary><p>It uses the direction each home faces and the height of the sun at our latitude. Trees and neighbours are not included, so look out of the window too.</p></details></div></section>
+</div>
+<article id="home" hidden></article>
+</main>
+
+<footer><div class="wrap"><p class="big">Come and see one.</p>
+  <div class="cols"><p>9 Harbour Steps, Port Arden<br>Monday to Saturday, 9:00 to 18:00</p><p><a href="#homes">Homes for sale</a><a href="#sell">Sell with us</a><a href="#people">Our agents</a></p>
+  <p class="made">Fairlatch and Port Arden are made up, and so are the homes and prices. Designed, modelled and built by Md Emon Sarker. <a href="../">See more work</a></p></div></div></footer>
+
+<div id="tray" hidden><div id="trayimgs"></div><p id="traytext"></p><button class="btn" id="compare">Compare</button><button class="plain" id="trayclear">Clear</button></div>
+<dialog id="cmp" aria-labelledby="cmp-h"><div class="dhead"><h2 id="cmp-h">Side by side</h2><button class="plain" data-close>Close</button></div><div class="tablewrap"><table id="cmptable"></table></div></dialog>
+<script src="homes.js"></script><script src="plan3d.js"></script><script src="app.js"></script>
+</body>
+</html>
