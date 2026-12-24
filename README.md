@@ -9,6 +9,7 @@ This is the code behind [my portfolio](https://emonsarker591-creator.github.io/)
 | Category | Project | What it does |
 | --- | --- | --- |
 | Websites | [Northspan](https://emonsarker591-creator.github.io/corporate-northspan/) | Corporate website for an engineering company, with an animated opening scene, projects, services, open roles and a brief form. [Code](corporate-northspan) |
+| Websites | [Duskwell](https://emonsarker591-creator.github.io/ecommerce-duskwell/) | Online lamp store with a room you can light, search and filters, basket and a three-step checkout. [Code](ecommerce-duskwell) |
 | Web apps | [Ledgerly](https://emonsarker591-creator.github.io/ledgerly/) | Billing for a small studio: invoices with a live preview, clients, expenses and yearly reports. [Code](ledgerly) |
 | Windows software | [Orbit Desktop](https://emonsarker591-creator.github.io/#orbit) | A new desktop for Windows 11 with its own taskbar, clock, music player and themes |
 | Windows software | [CT Hub](https://emonsarker591-creator.github.io/#cthub) | Sets up a new PC: tick the programs you want and press Install once |
@@ -21,7 +22,7 @@ The code for the websites and web apps is in this repository. The Windows progra
 
 ## How the websites are built
 
-Plain HTML, CSS and JavaScript, with no framework and no build step. Download the repository and open `index.html` in a browser to run it. Northspan is a concept for a made-up company. What you type into the sites and apps stays in your browser.
+Plain HTML, CSS and JavaScript, with no framework and no build step. Download the repository and open `index.html` in a browser to run it. Northspan and Duskwell are concepts for a made-up company and store, and Duskwell orders are samples. What you type into the sites and apps stays in your browser.
 
 ## Credits
 
