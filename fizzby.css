@@ -1,0 +1,30 @@
+
+:root{--bg:#ffbd62;--ink:#602216;--accent:var(--ink);--on:#fff8e6;--paper:#fff7da}
+body{transition:background-color .5s,color .3s}
+.brand,h1,h2{font-family:Fo8,Georgia,serif;font-weight:400}
+.brand{font-size:42px;transform:rotate(-6deg)}.brand sup{font:22px DM}
+#count{background:var(--on);color:var(--ink);border-radius:50%;width:23px;height:23px;line-height:23px}
+.nav{border:0}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:clamp(510px,48vw,780px)}
+.hero .stack{gap:clamp(20px,2.4vw,38px);padding-block:40px}
+h1{font-size:clamp(66px,8.2vw,132px);letter-spacing:-.07em;line-height:.98}
+.hero .btn{width:fit-content;font-size:18px;padding:17px 30px;gap:36px}
+#art{margin:auto;width:100%;max-height:74vh;object-fit:contain}
+#flavours{background:var(--ink);color:var(--on);padding:19px 0}
+#flavours .row{justify-content:space-evenly}
+#pick{gap:clamp(12px,4vw,69px)}
+#pick button{position:relative;border:0;border-radius:0;display:flex;gap:12px;align-items:center;font-size:17px;padding:12px 0}
+#pick button[aria-pressed=true]{box-shadow:inset 0 -2px var(--on)}
+.citrus{display:inline-block;width:36px;height:36px;flex-shrink:0;border-radius:50%;background:repeating-conic-gradient(var(--c) 0deg 33deg,#fff2cc 33deg 36deg);border:3px solid #fff2cc;box-shadow:0 0 0 2px var(--c)}
+#stats{justify-content:space-around;text-align:center}#stats strong{display:block;font:clamp(36px,4.4vw,70px) Fo8}
+#pack{background:#fff7da;color:#582319}#pack .grid2,#inside{align-items:center;gap:40px}
+#six{gap:7px}#six i{width:clamp(32px,5vw,60px);height:85px;border-radius:10px;border-block:5px solid #c1b7a6;display:grid;place-items:center;font:32px Fo8;color:#fff7da}
+#even{width:fit-content}.adjust{display:flex;align-items:center;gap:12px;padding:19px 0;border-bottom:1px solid var(--line)}
+.adjust strong{flex:1}.adjust button{width:37px;height:37px;border:1px solid var(--line);border-radius:50%;font-size:22px}
+.adjust .citrus{width:25px;height:25px}.adjust output{min-width:21px;text-align:center}
+#add{padding:18px;font-size:17px}#sheet{background:var(--paper)}
+@media(max-width:760px){
+.brand{font-size:31px}.hero{grid-template-columns:1fr;text-align:center}.hero .stack{padding-bottom:0;justify-items:center}h1{font-size:clamp(58px,14vw,86px)}
+#art{max-width:420px}#pick{width:100%;justify-content:space-around;gap:0}#pick button{flex-direction:column;font-size:13px}
+.adjust{gap:7px;font-size:14px}#inside,#pack .grid2{gap:34px}
+}

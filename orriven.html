@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orriven — World time watch | Md Emon Sarker</title>
+<meta name="description" content="Compare four time zones on a live dial. An interactive project by Md Emon Sarker.">
+<link rel="canonical" href="https://emonsarker591-creator.github.io/orriven.html">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="base.css">
+
+<link rel="stylesheet" href="orriven.css">
+</head>
+<body id="orriven">
+<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>05 / 12 &nbsp; · &nbsp; Independent project</span><a href="planroom.html">Next · Planroom →</a></div>
+<header class="nav wrap"><a class="brand" href="#">◎ ORRIVEN</a><nav><a href="#collection">Collection</a><a href="#atelier">Atelier</a><button id="spec">Specifications</button></nav><button class="ghost" id="save">♡ Save watch</button></header><main>
+<section class="wrap cover" id="collection"><div class="stack"><div class="kicker">The celestial series</div><h1>Lune<br><i>N°08</i></h1><p class="sub">Automatic &nbsp; / &nbsp; 38 mm &nbsp; / &nbsp; Rose gold</p><a href="#atelier" class="btn">Explore the movement ↘</a>
+<div class="time"><div class="between"><label class="kicker" for="moment">Local time</label><output id="clock"></output></div><div class="pills" id="cities"></div><div class="between"><input type="range" id="moment" aria-label="Preview another time up to 12 hours earlier or later" min="-720" max="720" step="15" value="0"><button id="now">Live</button></div></div></div>
+<button id="inspect" aria-label="Zoom watch"><canvas width="880" height="1060" id="art"></canvas><span>＋</span></button></section>
+<section id="atelier"><div class="wrap block grid2"><img src="gears.webp" alt="Macro view of the gold gears of a watch movement" loading="lazy"><div class="stack"><p class="kicker">Atelier &nbsp; / &nbsp; 01</p><h2>Night<br><i>and day.</i></h2><p class="sub">The small disc at six o’clock makes a single turn each day. A rising moon marks the evening. The date window rolls over at local midnight.</p><p>Move the time slider or change the city to see how the dial responds.</p><button id="compare" class="ghost">Compare city times ↗</button></div></div></section></main>
+
+<footer class="wrap foot"><small>Orriven · Design concept by Md Emon Sarker · Movement close-up (AI-assisted)</small><a href="index.html#work">All projects ↗</a></footer>
+<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
+<div id="status" role="status"></div>
+<script src="art.js"></script>
+<script src="common.js"></script>
+<script src="orriven.js"></script>
+</body></html>

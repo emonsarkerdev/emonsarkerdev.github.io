@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layerlift — 3D layer viewer | Md Emon Sarker</title>
+<meta name="description" content="Explore 3D surfaces and layer cross-sections. An interactive project by Md Emon Sarker.">
+<link rel="canonical" href="https://emonsarker591-creator.github.io/layerlift.html">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="workbench.css">
+<link rel="stylesheet" href="layerlift.css">
+</head>
+<body id="layerlift">
+<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>08 / 12 &nbsp; · &nbsp; Independent project</span><a href="hushair.html">Next · Hushair →</a></div>
+<header class="nav"><a href="#" class="brand"><i>❖</i>Layerlift</a><div class="row"><button id="save" class="ghost">Save setup</button><button class="btn" id="export">Export ↓</button></div></header>
+<main class="bench"><section class="workspace"><div class="between"><b id="model"></b><div class="pills" id="modes"></div></div><canvas id="art" width="760" height="920" aria-label="Interactive fluted vessel or current cross section"></canvas><div class="slab"><div class="between"><label for="layer">Layer preview</label><output id="current"></output></div><input id="layer" type="range" min="1" max="640" value="640"></div></section>
+<aside class="stack"><h2>Print setup</h2><label>Model<select id="shape"><option>Helix vase</option><option>Ripple urn</option><option>Flare cup</option></select></label>
+<div class="stack rule"><div class="between"><h3>Filament</h3><output id="material"></output></div><div class="swatches" id="colors"></div></div>
+<div class="stack rule"><label>Layer height<select id="height"><option value="0.1">0.10 mm · Fine</option><option value="0.2" selected>0.20 mm · Standard</option><option value="0.32">0.32 mm · Draft</option></select></label>
+<label><span class="between">Rotation <output id="angle"></output></span><input id="rotate" type="range" min="-180" max="180" value="0"></label>
+<div class="between"><b>Section</b><output id="z"></output></div>
+<canvas id="slice" width="320" height="320" aria-label="Cross-section of current layer"></canvas></div>
+<button id="full" class="ghost">Show complete model</button><small>Geometry study · 128 mm tall. Export a visual reference or setup file. No machine instructions are generated.</small></aside></main>
+
+<footer class="wrap foot"><small>Layerlift · Design concept by Md Emon Sarker</small><a href="index.html#work">All projects ↗</a></footer>
+<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
+<div id="status" role="status"></div>
+<script src="art.js"></script>
+<script src="common.js"></script>
+<script src="layerlift.js"></script>
+</body></html>

@@ -1,0 +1,9 @@
+
+:root{--bg:#ecf4f0;--ink:#103433;--accent:#027b69}
+.workspace{background:radial-gradient(ellipse at 40% 42%,#fff,#dcefe8)}
+#art{cursor:grab;touch-action:none}#art:active{cursor:grabbing}
+#views{background:white;border-radius:12px;padding:4px}#views button{padding:6px 21px}
+#colors button{width:41px;height:41px}
+.toolbar{box-shadow:0 8px 20px #14403b10;gap:24px}
+#fabric{color:var(--accent);font-weight:700}
+

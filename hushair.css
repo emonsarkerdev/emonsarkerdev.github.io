@@ -1,0 +1,23 @@
+
+:root{--ink:#103d39;--accent:#15725e;--bg:#d8eee1;--paper:#f8faf5;--wide:min(89%,1180px)}
+body{background:linear-gradient(124deg,#fcfaf1 0%,#b9e4d3 51%,#9cc3b7);min-height:100vh}
+.nav{border-color:#31594935}.brand{font-weight:900}
+main{display:grid;grid-template-columns:1.3fr 1fr;gap:8%;align-items:center;padding-block:48px}
+.display{display:grid;position:relative;isolation:isolate}
+h1{line-height:.95;font-size:clamp(68px,7.4vw,120px);font-weight:750;margin-top:19px}
+.display canvas{width:83%;margin:-23% 0 0 14%;z-index:-1}
+article.panel{border-radius:34px;padding:clamp(22px,2.5vw,42px);box-shadow:0 30px 60px #204c371a}
+h2{font-size:30px;margin-top:6px}
+#power,#dial button{width:44px;height:44px;border-radius:50%;font-size:24px;border:1px solid var(--line)}
+#power[aria-pressed=true]{background:var(--accent);color:white}
+#dial{position:relative;width:min(100%,310px);margin:auto;display:grid;place-items:center;touch-action:none;cursor:crosshair}
+#dial svg{width:100%;transform:rotate(-90deg);fill:none;stroke-width:13}
+#gauge{stroke:var(--accent);stroke-linecap:round}
+#thumb{fill:white;stroke:var(--accent);stroke-width:5}
+#dial>div{position:absolute;text-align:center;width:76%;font-size:14px}
+#target{font-size:clamp(36px,4vw,58px);letter-spacing:-.07em;line-height:1.3}
+#dial button{width:36px;height:36px;font-size:19px}.pills button{flex:1}
+#details{font-size:14px;color:#516e67}.rule{gap:12px}.link{white-space:nowrap}
+#sheetbody .between{gap:10px}
+@media(max-width:760px){main{display:block;padding-top:24px}.display{display:flex;align-items:center;margin-bottom:12px}.display canvas{width:45%;margin:0}h1{font-size:9.5vw}.brand{font-size:26px}.kicker{font-size:10px}#details{font-size:13px}#dial{width:min(100%,240px)}.panel.stack{gap:13px}}
+

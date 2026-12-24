@@ -1,0 +1,24 @@
+
+:root{--bg:#f8efd9;--ink:#73172c;--accent:#79172e;--on:#fff4d9;--paper:#fffaf0}
+body{font-family:DM,Arial,sans-serif}.nav .brand{font:35px Bod,serif;padding:2px 11px 10px;border:1px solid;border-radius:50%}.brand i{font:28px BoIt;margin-left:-8px;position:relative;top:9px}
+.btn,.ghost{border-radius:2px;letter-spacing:.04em}
+.invite{display:grid;grid-template-columns:1fr 1.04fr;gap:7%;align-items:center;padding-block:4vw 6vw}
+.arch{border-radius:50% 50% 3px 3px / 40% 40% 3px 3px;border:1px solid #b78642;padding:12px;position:relative}
+.arch img{width:100%;border-radius:inherit}
+.arch:after,.arch:before{content:'✾';position:absolute;font:clamp(58px,8vw,126px)/1 Georgia;color:#7c1c30;text-shadow:3px 2px #e3bd68}
+.arch:after{bottom:-5%;left:-6%}.arch:before{top:7%;right:2%}
+.letter{text-align:center;display:grid;justify-items:center;padding-top:25px}
+h1,h2{font-family:BoIt,Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.045em}
+h1{font-size:clamp(80px,8.4vw,133px);margin:18px 0 0}h1 span{font-family:Bod,serif;color:#b08a49}
+#seal{max-width:460px;width:84%;margin-top:-12%;position:relative;transition:margin .55s}
+#seal[aria-expanded=true]{margin-top:-2%}#seal span{display:block;margin-top:7px}
+#story{background:#203e36;color:#f4e9cb}
+.grid2{align-items:center;gap:7%}#flowers,#garden{background:url(vowDetails.webp) right top/202% 202%;aspect-ratio:1.25}
+#garden{background-position:right bottom;aspect-ratio:1}
+#calendar{width:fit-content}#timeline p{border-bottom:1px solid #be995388;padding:14px 0;display:flex;gap:22px;font-size:18px}
+#timeline b{width:95px;flex-shrink:0}
+#travel{border-top:1px solid #b68d49}
+@media(max-width:760px){.invite{display:flex;flex-direction:column-reverse;padding-block:34px;gap:32px}.letter{padding-top:0;width:100%}
+.arch{width:90%}.grid2{gap:32px}.kicker{font-size:11px}#timeline p{gap:10px;font-size:16px}#timeline b{width:76px}
+.nav .brand{font-size:27px}.brand i{font-size:23px}}
+

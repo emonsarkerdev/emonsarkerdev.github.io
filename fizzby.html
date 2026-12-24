@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fizzby — Fruit soda storefront | Md Emon Sarker</title>
+<meta name="description" content="Mix six cans and manage a shopping bag. An interactive project by Md Emon Sarker.">
+<link rel="canonical" href="https://emonsarker591-creator.github.io/fizzby.html">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="base.css">
+
+<link rel="stylesheet" href="fizzby.css">
+</head>
+<body id="fizzby">
+<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>01 / 12 &nbsp; · &nbsp; Independent project</span><a href="vellaro.html">Next · Vellaro →</a></div>
+<header class="wrap nav"><a href="#" class="brand">fizzby<sup>✦</sup></a><nav><a href="#flavours">Flavours</a><a href="#inside">Inside the can</a><a href="#pack">Build a pack</a></nav><button class="btn bag">Bag <span id="count">0</span></button></header>
+<main><section class="wrap hero"><div class="stack"><p class="kicker">Fruit soda &nbsp; / &nbsp; <span id="number">01</span></p><h1>Sip some<br>sunshine.</h1><p class="sub">Sparkling water. Real fruit juice.<br>Your new picnic essential.</p><a href="#pack" class="btn">Shop the 6-pack <span>→</span></a></div>
+<canvas width="880" height="940" id="art" aria-label="Illustration of a cold fruit soda can with citrus slices"></canvas></section>
+<div id="flavours"><div class="wrap row"><span class="kicker">Pick your flavour</span><div id="pick" class="pills"></div></div></div>
+<section id="inside" class="wrap block grid2"><div class="stack"><span class="kicker">Inside the can</span><h2 id="taste"></h2><p class="sub" id="desc"></p></div><div id="stats" class="row"></div></section>
+<section id="pack"><div class="wrap block grid2"><div class="stack"><p class="kicker">6 × 330 ml · $14.00</p><h2>Mix your six.</h2><div id="six" class="row"></div><b id="left" aria-live="polite"></b><button id="even" class="ghost">Two of each</button></div>
+<div class="stack" id="builder"><div id="mix"></div><button id="add" class="btn">Add to bag · $14</button></div></div></section></main>
+
+<footer class="wrap foot"><small>Fizzby · Design concept by Md Emon Sarker</small><a href="index.html#work">All projects ↗</a></footer>
+<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
+<div id="status" role="status"></div>
+<script src="art.js"></script>
+<script src="common.js"></script>
+<script src="fizzby.js"></script>
+</body></html>

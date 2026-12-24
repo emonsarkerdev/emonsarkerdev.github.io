@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planroom — 2D & 3D room planner | Md Emon Sarker</title>
+<meta name="description" content="Move furniture and export a 2D or 3D plan. An interactive project by Md Emon Sarker.">
+<link rel="canonical" href="https://emonsarker591-creator.github.io/planroom.html">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="workbench.css">
+<link rel="stylesheet" href="planroom.css">
+</head>
+<body id="planroom">
+<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>06 / 12 &nbsp; · &nbsp; Independent project</span><a href="nivara.html">Next · Nivara →</a></div>
+<header class="nav"><a class="brand" href="#"><i>◩</i>Planroom</a><div class="row"><button class="ghost" id="undo">↶ Undo</button><button class="btn" id="export">Export PNG ↗</button></div></header>
+<main class="bench"><section class="workspace">
+<div class="between"><div><strong>Living room</strong> &nbsp; 24 m²</div><div class="pills" id="views"></div></div>
+<canvas id="art" width="1070" height="1000" aria-label="Room model with a three-seat sofa, oak floor and furniture"></canvas>
+<div class="toolbar"><button id="left" aria-label="Rotate left">↶ 15°</button><button id="home">Reset camera</button><button id="right" aria-label="Rotate right">15° ↷</button></div></section>
+<aside class="stack"><h2>Properties</h2><div class="rule stack"><span class="kicker">Furniture &nbsp; / &nbsp; Sofa</span><div><h3>Arlo 3-seat</h3><small>285 × 105 × 96 cm</small></div><div class="between"><b>Upholstery</b><output id="fabric"></output></div><div class="swatches" id="colors"></div></div>
+<div class="stack rule"><h3>Position</h3><label><span class="between">From left wall <output id="xval"></output></span><input id="x" type="range" min="130" max="303"></label>
+<label><span class="between">From rear wall <output id="yval"></output></span><input id="y" type="range" min="10" max="58"></label>
+<small>Drag the sofa in the room or use the sliders. Both views share the same measurements.</small></div>
+<div class="stack rule"><button id="snapshot" class="btn">Save layout</button><button id="restore" class="ghost">Restore saved layout</button><button id="reset" class="link">Original layout</button></div></aside></main>
+
+<footer class="wrap foot"><small>Planroom · Design concept by Md Emon Sarker</small><a href="index.html#work">All projects ↗</a></footer>
+<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
+<div id="status" role="status"></div>
+<script src="art.js"></script>
+<script src="common.js"></script>
+<script src="planroom.js"></script>
+</body></html>

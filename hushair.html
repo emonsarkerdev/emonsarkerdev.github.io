@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hushair — Climate controller | Md Emon Sarker</title>
+<meta name="description" content="Change the mist and schedule humidity settings. An interactive project by Md Emon Sarker.">
+<link rel="canonical" href="https://emonsarker591-creator.github.io/hushair.html">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="base.css">
+
+<link rel="stylesheet" href="hushair.css">
+</head>
+<body id="hushair">
+<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>09 / 12 &nbsp; · &nbsp; Independent project</span><a href="cruxden.html">Next · Cruxden →</a></div>
+<header class="nav wrap"><a class="brand" href="#">〽 hushair</a><button id="schedules" class="ghost">Schedule <span id="count"></span></button></header>
+<main class="wrap"><section class="display"><div><p class="kicker">Indoor climate</p><h1>Find your<br>balance.</h1></div><canvas id="art" width="820" height="980" aria-label="Humidifier with a live target display and animated mist"></canvas></section>
+<article class="panel stack"><div class="between"><div><p class="kicker">Humidifier · 01</p><h2>Living room</h2></div><button id="power" aria-label="Device power" aria-pressed="true">⏻</button></div>
+<div id="dial"><svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="127" stroke="#e1eae4"/><circle cx="150" cy="150" r="127" id="gauge"/><circle id="thumb" cx="150" cy="23" r="11"/></svg><div><span>Target humidity</span><div class="between"><button id="down" aria-label="Lower humidity">−</button><strong id="target"></strong><button id="up" aria-label="Raise humidity">+</button></div><span id="powerstate"></span></div></div>
+<label><span class="between">30% <span>Humidity</span> 70%</span><input type="range" id="range" min="30" max="70" value="55" aria-label="Target humidity"></label>
+<div class="pills" id="mode"></div><div class="rule between"><div><b id="state"></b><p id="details"></p></div><button id="history" class="link">Activity ↗</button></div></article></main>
+
+<footer class="wrap foot"><small>Hushair · Design concept by Md Emon Sarker</small><a href="index.html#work">All projects ↗</a></footer>
+<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
+<div id="status" role="status"></div>
+<script src="art.js"></script>
+<script src="common.js"></script>
+<script src="hushair.js"></script>
+</body></html>

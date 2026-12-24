@@ -1,0 +1,22 @@
+
+:root{--bg:#230c19;--paper:#391125;--ink:#fbebd8;--accent:#ffdbad;--on:#2a0c1c}
+body{background:radial-gradient(ellipse at 70% 24%,#8f3351 0%,#3f1226 29%,#1d0b18 64%)}
+.brand{font:clamp(20px,2.2vw,34px) Bod,serif;letter-spacing:.14em}
+.cover{display:grid;grid-template-columns:1fr 1.1fr;position:relative;align-items:center;gap:4%;isolation:isolate}
+.cover .stack{padding:60px 0;gap:30px}.kicker{color:var(--accent);letter-spacing:.18em}
+h1,h2{font-family:Bod,serif;font-weight:400;line-height:.95}
+h1{font-size:clamp(100px,10vw,164px)}
+i{font-family:BoIt,Georgia,serif;font-style:normal;color:var(--accent)}
+#inspect{position:relative;cursor:zoom-in}#art{width:100%;max-height:88vh;object-fit:contain}
+#inspect span{font-size:26px;position:absolute;bottom:40px;right:5%;border:1px solid #fff7;width:46px;height:46px;border-radius:50%}
+.time{max-width:510px;padding-top:24px;margin-top:12px;border-top:1px solid #ffffff47}
+#clock{font:14px Mono,monospace}.time .between{gap:20px}
+#cities{gap:24px;margin-block:12px}#cities button{border:none;border-radius:0;padding:8px 0;font-size:17px}
+#cities [aria-pressed=true]{background:none;color:var(--accent);box-shadow:inset 0 -1px var(--accent)}
+#moment{margin:0}#now{font-size:14px;color:var(--accent)}
+.cover .btn,#compare{width:fit-content}
+#atelier{background:#f4e9d7;color:#381926}#atelier .grid2{align-items:center;gap:6%}#atelier i,#atelier .kicker{color:#924422}
+#atelier img{width:100%}#atelier h2{font-size:clamp(72px,8vw,127px)}
+#zoomed{display:block;margin:auto;max-height:64vh;object-fit:contain;max-width:100%}
+@media(max-width:760px){.brand{font-size:17px;letter-spacing:.08em}.cover{display:flex;flex-direction:column;gap:0}.cover .stack{display:contents}.cover .kicker{margin-top:27px}.cover h1{font-size:18vw;display:flex;gap:14px;margin-top:17px}.cover .sub{font-size:15px;margin:18px 0}.cover .btn{order:4;margin-bottom:40px}.time{order:3;margin:0 0 20px;width:100%}.time .kicker{margin:0}.time .between{flex-wrap:wrap;gap:6px}#moment{width:80%}#inspect{max-width:360px}#art{max-height:46vh}#cities{gap:15px}#cities button{font-size:15px}#atelier .grid2{gap:28px}}
+

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledgerly — Invoice workspace | Md Emon Sarker</title>
+<meta name="description" content="Create, save and print invoices. An interactive project by Md Emon Sarker.">
+<link rel="canonical" href="https://emonsarker591-creator.github.io/ledgerly.html">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="base.css">
+
+<link rel="stylesheet" href="ledgerly.css">
+</head>
+<body id="ledgerly">
+<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>03 / 12 &nbsp; · &nbsp; Independent project</span><a href="lunito.html">Next · Lunito →</a></div>
+<header class="nav wrap"><a href="#" class="brand"><i>◈</i> Ledgerly</a><nav id="views"><button>Overview</button><button>Invoices</button><button>Clients</button><button>Reports</button></nav><button id="company" class="ghost">Studio settings</button></header>
+<main class="wrap"><div class="between top"><h1>Overview</h1><button id="create" class="btn">＋ New invoice</button></div>
+<div id="dash"><section id="balance"><div class="between"><span>Payments received</span><span>USD</span></div><strong id="paid"></strong><div class="between"><div>Outstanding<b id="open"></b></div><div>Drafts<b id="drafts"></b></div></div></section>
+<section class="panel"><div class="between"><h3>Invoice activity</h3><select id="months" aria-label="Chart period"><option value="6">6 months</option><option value="12">12 months</option></select></div><div class="row legend"><span>● Invoiced</span><span>● Paid</span></div><div id="chart"></div></section></div>
+<section class="panel" id="tablebox"><div class="between toolbar"><h3 id="listtitle">Recent invoices</h3><div class="controls"><input id="search" type="search" aria-label="Search" placeholder="Search clients or IDs"><select aria-label="Payment status" id="statusfilter"><option>All statuses</option><option>Draft</option><option>Sent</option><option>Paid</option><option>Overdue</option></select></div></div>
+<div class="scroll"><table><thead></thead><tbody></tbody></table></div><div class="between bottom"><small id="summary"></small><button class="link" id="export">Download CSV ↓</button></div></section>
+<div class="between tag"><small id="local"></small><button id="blank" class="link">Open blank workspace</button></div></main>
+<div id="drawer" hidden><div class="between"><h2 id="formtitle"></h2><button class="ghost" id="exit">Close ×</button></div><form id="edit">
+<label>Client<input name="client" required maxlength="72" list="clients" placeholder="Studio name"></label><datalist id="clients"></datalist>
+<div class="pair"><label>Issued<input name="issued" type="date" required></label><label>Due<input name="due" type="date" required></label></div>
+<label>Status<select name="state"><option>Draft</option><option>Sent</option><option>Paid</option></select></label>
+<div class="between"><b>Line items</b><button class="link" id="item" type="button">＋ Add item</button></div><div id="lines" class="stack"></div>
+<div class="between"><label>Tax (%)<input name="tax" required type="number" step=".01" min="0" max="100"></label><div class="total"><small>Invoice total</small><h2 id="amount" aria-live="polite"></h2></div></div>
+<label>Notes<textarea name="notes" maxlength="1000" placeholder="Payment terms or project details"></textarea></label>
+<button class="btn">Save invoice</button><button type="button" id="print" class="ghost">Print / Save PDF</button><small>Invoices stay in this browser. “Sent” records a status only.</small></form></div>
+<section id="bill"></section>
+
+<footer class="wrap foot"><small>Ledgerly · Design concept by Md Emon Sarker</small><a href="index.html#work">All projects ↗</a></footer>
+<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
+<div id="status" role="status"></div>
+
+<script src="common.js"></script>
+<script src="ledgerly.js"></script>
+</body></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cruxden — Climbing gym | Md Emon Sarker</title>
+<meta name="description" content="Trace routes and plan a climbing session. An interactive project by Md Emon Sarker.">
+<link rel="canonical" href="https://emonsarker591-creator.github.io/cruxden.html">
+<link rel="icon" href="mark.png">
+<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="base.css">
+
+<link rel="stylesheet" href="cruxden.css">
+</head>
+<body id="cruxden">
+<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>10 / 12 &nbsp; · &nbsp; Independent project</span><a href="threadwing.html">Next · Threadwing →</a></div>
+<header class="nav wrap"><a class="brand" href="#">◭ CRUXDEN</a><nav><a href="#routes">Routes</a><a href="#passes">Passes</a><a href="#hours">Hours</a></nav><button class="btn" id="tickets">My plan ↗</button></header>
+<main><section class="wrap grid2" id="routes"><div class="climber"><img src="climb.webp" alt="Climber reaching for a hold on a bouldering wall"><h1>Your<br><span>next move.</span></h1></div>
+<div class="wall stack"><h2>Pick a route.</h2><div class="pills" id="levels"></div><canvas width="663" height="540" id="art" aria-label="South wall route from starting hold to top"></canvas><div class="between"><div><h3 id="route"></h3><p id="grade"></p></div><a href="#passes" class="btn">Book a climb ↓</a></div>
+<button class="link" id="replay">↻ Trace route again</button></div></section>
+<section class="block" id="passes"><div class="wrap grid2"><div class="stack"><div class="kicker">Day pass &nbsp; / &nbsp; South wall</div><h2>Plan your<br>session.</h2><p class="sub">£14 per climber · 90 minutes<br>Optional shoe hire · £3 per person</p><p id="chosen"></p></div><form class="panel"><div class="pair"><label>Visit date<input type="date" name="date" required></label><label>Climbers<select name="people"></select></label></div><label>Arrival time<select name="slot" required></select></label>
+<label class="row"><input type="checkbox" name="shoes"> Include shoe hire</label><div class="between rule"><b>Session total</b><h3 id="price"></h3></div><button class="btn">Review day pass →</button><small>Planning only. No reservation or charge will be made.</small></form></div></section>
+<section class="wrap block grid2" id="hours"><h2>Opening hours</h2><div class="stack"><div class="between rule"><b>Mon – Fri</b> 07:00 – 22:00</div><div class="between rule"><b>Sat – Sun</b> 09:00 – 20:00</div><p>All times use your device’s local time.</p></div></section></main>
+
+<footer class="wrap foot"><small>Cruxden · Design concept by Md Emon Sarker · Climbing photograph (AI-assisted)</small><a href="index.html#work">All projects ↗</a></footer>
+<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
+<div id="status" role="status"></div>
+<script src="art.js"></script>
+<script src="common.js"></script>
+<script src="cruxden.js"></script>
+</body></html>
