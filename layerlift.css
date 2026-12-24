@@ -1,10 +1,53 @@
-
-:root{--bg:#191b1e;--paper:#232528;--ink:#f7f7f8;--accent:#ff7939;--on:#18191a;color-scheme:dark}
-.workspace{background:radial-gradient(ellipse at 50% 40%,#323438,#161719)}
-#art{height:clamp(375px,60vh,800px);cursor:ew-resize;touch-action:pan-y}
-#slice{height:135px;width:100%;object-fit:contain;border:1px solid var(--line);border-radius:12px;background:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px),#191b1e;background-size:17px 17px}
-output{color:#ffa977;font:14px Mono,monospace}
-.slab{width:min(96%,640px);margin:auto;background:#2a2b2f;padding:14px 19px;border-radius:14px}
-#colors{justify-content:space-between}
-@media(max-width:760px){#art{height:40vh}header.nav .row button{font-size:12px}.brand{font-size:21px}}
-
+:root {
+  --bg: #191b1e;
+  --paper: #232528;
+  --ink: #f7f7f8;
+  --accent: #ff7939;
+  --on: #18191a;
+  color-scheme: dark;
+}
+.workspace {
+  background: radial-gradient(ellipse at 50% 40%, #323438, #161719);
+}
+#art {
+  height: clamp(375px, 60vh, 800px);
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+#slice {
+  height: 135px;
+  width: 100%;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background:
+    linear-gradient(#fff1 1px, transparent 1px), linear-gradient(90deg, #fff1 1px, transparent 1px), #191b1e;
+  background-size: 17px 17px;
+}
+output {
+  color: #ffa977;
+  font:
+    14px Mono,
+    monospace;
+}
+.slab {
+  width: min(96%, 640px);
+  margin: auto;
+  background: #2a2b2f;
+  padding: 14px 19px;
+  border-radius: 14px;
+}
+#colors {
+  justify-content: space-between;
+}
+@media (max-width: 760px) {
+  #art {
+    height: 40vh;
+  }
+  header.nav .row button {
+    font-size: 12px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+}

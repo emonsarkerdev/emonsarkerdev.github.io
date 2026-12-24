@@ -1,9 +1,61 @@
+:root {
+  --bg: #ecf4f0;
+  --ink: #103433;
+  --accent: #027b69;
+}
+.workspace {
+  background: radial-gradient(ellipse at 40% 42%, #fff, #dcefe8);
+}
+#art {
+  cursor: grab;
+  touch-action: none;
+}
+#art:active {
+  cursor: grabbing;
+}
+#views {
+  background: white;
+  border-radius: 12px;
+  padding: 4px;
+}
+#views button {
+  padding: 6px 21px;
+}
+#colors button {
+  width: 41px;
+  height: 41px;
+}
+.toolbar {
+  box-shadow: 0 8px 20px #14403b10;
+  gap: 24px;
+}
+#fabric {
+  color: var(--accent);
+  font-weight: 700;
+}
 
-:root{--bg:#ecf4f0;--ink:#103433;--accent:#027b69}
-.workspace{background:radial-gradient(ellipse at 40% 42%,#fff,#dcefe8)}
-#art{cursor:grab;touch-action:none}#art:active{cursor:grabbing}
-#views{background:white;border-radius:12px;padding:4px}#views button{padding:6px 21px}
-#colors button{width:41px;height:41px}
-.toolbar{box-shadow:0 8px 20px #14403b10;gap:24px}
-#fabric{color:var(--accent);font-weight:700}
-
+#pieces button,
+#flooring button {
+  padding: 8px 6px;
+}
+#pieces,
+#flooring {
+  flex-wrap: nowrap;
+}
+#guide {
+  min-height: 3em;
+}
+#planroom .bench aside {
+  gap: 17px;
+}
+#planroom .bench aside .stack {
+  gap: 13px;
+}
+.preview #planroom .bench aside {
+  align-content: center;
+}
+.preview #planroom aside > .stack:last-child,
+.preview #planroom #guide,
+.preview #planroom aside .row {
+  display: none;
+}

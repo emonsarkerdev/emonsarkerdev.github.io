@@ -1,30 +1,113 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Threadwing — Embroidery editor | Md Emon Sarker</title>
-<meta name="description" content="Customise the stitching and export vector artwork. An interactive project by Md Emon Sarker.">
-<link rel="canonical" href="https://emonsarker591-creator.github.io/threadwing.html">
-<link rel="icon" href="mark.png">
-<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="base.css">
-<link rel="stylesheet" href="workbench.css">
-<link rel="stylesheet" href="threadwing.css">
-</head>
-<body id="threadwing">
-<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>11 / 12 &nbsp; · &nbsp; Independent project</span><a href="cuepath.html">Next · Cuepath →</a></div>
-<header class="nav"><a class="brand" href="#"><i>✤</i>Threadwing</a><div class="row"><button class="ghost" id="save">Save colours</button><button class="btn" id="export">Export ↗</button></div></header>
-<main class="bench"><section class="workspace"><div class="between"><b>Papillon &nbsp; / &nbsp; 017</b><span class="kicker">Satin stitch</span></div>
-<canvas width="980" height="980" id="art" aria-label="Butterfly embroidery stitches inside a wooden hoop"></canvas>
-<div class="transport"><div class="between"><button class="btn" id="play">▶ Replay</button><output id="counter"></output><select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
-<input type="range" min="0" max="3318" value="3318" id="stitches" aria-label="Stitch position"></div></section>
-<aside class="stack"><h2>Thread list</h2><div id="swatch" class="pills"></div><div id="threads"></div><label>Pattern rotation<span class="between"><input id="rotate" type="range" min="-35" max="35" value="0"><output id="deg">0°</output></span></label><div class="rule stack"><h3>Hoop Ø 160 mm</h3><p class="small">Change a thread colour, scrub through the stitch sequence or export your artwork. The stitch paths are for visual design.</p><button id="reset" class="ghost">Reset palette</button></div></aside></main>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Threadwing — Embroidery editor | Md Emon Sarker</title>
+    <meta
+      name="description"
+      content="Customise the stitching and export vector artwork. An interactive project by Md Emon Sarker." />
+    <link rel="canonical" href="https://emonsarker591-creator.github.io/threadwing.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Threadwing — Embroidery editor | Md Emon Sarker" />
+    <meta
+      property="og:description"
+      content="Follow a butterfly from its first stitch to the last. Adjust the six thread colours, rotate the motif and export the visible design." />
+    <meta property="og:image" content="https://emonsarker591-creator.github.io/social.png" />
+    <meta property="og:url" content="https://emonsarker591-creator.github.io/threadwing.html" />
+    <link rel="icon" href="mark.png" />
+    <link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="workbench.css" />
+    <link rel="stylesheet" href="threadwing.css" />
+  </head>
+  <body id="threadwing">
+    <div class="port">
+      <a href="index.html#work">← Emon’s portfolio</a
+      ><button id="project-notes" aria-haspopup="dialog" aria-label="About Threadwing">
+        <span>11 / 12 &nbsp; · &nbsp; </span>About<span> this project</span> ⓘ</button
+      ><a href="cuepath.html">Next · Cuepath →</a>
+    </div>
+    <header class="nav">
+      <a class="brand" href="#"><i>✤</i>Threadwing</a>
+      <div class="row">
+        <button class="ghost" id="save">Save colours</button
+        ><button class="btn" id="export">Export ↗</button>
+      </div>
+    </header>
+    <main class="bench">
+      <section class="workspace">
+        <div class="between">
+          <b>Papillon &nbsp; / &nbsp; 017</b><span class="kicker">Satin stitch</span>
+        </div>
+        <canvas
+          width="980"
+          height="980"
+          id="art"
+          aria-label="Butterfly embroidery stitches inside a wooden hoop"></canvas>
+        <div class="transport">
+          <div class="between">
+            <button class="btn" id="play">▶ Replay</button><output id="counter"></output
+            ><select id="speed" aria-label="Playback speed">
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+              <option value="4">4×</option>
+            </select>
+          </div>
+          <input type="range" min="0" max="3318" value="3318" id="stitches" aria-label="Stitch position" />
+        </div>
+      </section>
+      <aside class="stack">
+        <h2>Thread list</h2>
+        <div id="swatch" class="pills"></div>
+        <div id="threads"></div>
+        <label
+          >Pattern rotation<span class="between"
+            ><input id="rotate" type="range" min="-35" max="35" value="0" /><output id="deg"
+              >0°</output
+            ></span
+          ></label
+        >
+        <div class="rule stack">
+          <h3>Hoop Ø 160 mm</h3>
+          <p class="small">
+            Change a thread colour, scrub through the stitch sequence or export your artwork. The stitch
+            paths are for visual design.
+          </p>
+          <button id="reset" class="ghost">Reset palette</button>
+        </div>
+      </aside>
+    </main>
 
-<footer class="wrap foot"><small>Threadwing · Design concept by Md Emon Sarker</small><a href="index.html#work">All projects ↗</a></footer>
-<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
-<div id="status" role="status"></div>
-<script src="art.js"></script>
-<script src="common.js"></script>
-<script src="threadwing.js"></script>
-</body></html>
+    <footer class="wrap foot">
+      <small>Threadwing · Independent project by Md Emon Sarker</small
+      ><a href="index.html#work">All projects ↗</a>
+    </footer>
+    <template id="project-copy" data-title="Threadwing"
+      ><div id="project-info">
+        <p class="project-kind">Embroidery editor · Independent project</p>
+        <p>
+          Follow a butterfly from its first stitch to the last. Adjust the six thread colours, rotate the
+          motif and export the visible design.
+        </p>
+        <strong>Cubic curves · Canvas · SVG export</strong>
+        <p class="scope">The vector artwork is for design review. It contains no machine instructions.</p>
+        <div class="project-actions">
+          <a
+            href="https://github.com/emonsarker591-creator/emonsarker591-creator.github.io/blob/main/threadwing.js"
+            >View source ↗</a
+          ><a href="https://www.freelancer.com/u/emongd">Work with Emon ↗</a>
+        </div>
+      </div></template
+    >
+    <dialog id="sheet" aria-labelledby="sheettitle">
+      <button id="sheetclose" aria-label="Close">×</button>
+      <div id="sheetbody"></div>
+    </dialog>
+    <div id="status" role="status"></div>
+    <script src="art.js"></script>
+    <script src="common.js"></script>
+    <script src="threadwing.js"></script>
+  </body>
+</html>

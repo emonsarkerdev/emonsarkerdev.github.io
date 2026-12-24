@@ -1,27 +1,84 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lunito — Spanish lessons | Md Emon Sarker</title>
-<meta name="description" content="Learn Spanish with Paco and build a wordbook. An interactive project by Md Emon Sarker.">
-<link rel="canonical" href="https://emonsarker591-creator.github.io/lunito.html">
-<link rel="icon" href="mark.png">
-<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="base.css">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lunito — Spanish lessons | Md Emon Sarker</title>
+    <meta
+      name="description"
+      content="Learn Spanish with Paco and build a wordbook. An interactive project by Md Emon Sarker." />
+    <link rel="canonical" href="https://emonsarker591-creator.github.io/lunito.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lunito — Spanish lessons | Md Emon Sarker" />
+    <meta
+      property="og:description"
+      content="Short lessons pair everyday Spanish phrases with immediate feedback. Save useful words to a personal list and revisit a lesson to improve your score." />
+    <meta property="og:image" content="https://emonsarker591-creator.github.io/social.png" />
+    <meta property="og:url" content="https://emonsarker591-creator.github.io/lunito.html" />
+    <link rel="icon" href="mark.png" />
+    <link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="base.css" />
 
-<link rel="stylesheet" href="lunito.css">
-</head>
-<body id="lunito">
-<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>04 / 12 &nbsp; · &nbsp; Independent project</span><a href="orriven.html">Next · Orriven →</a></div>
-<header class="nav wrap"><a href="#" class="brand">lunito<sup>★</sup></a><div class="row"><button class="ghost" id="book">Wordbook <b id="saved">0</b></button><button class="ghost" id="lessons">Lessons</button></div></header>
-<main class="wrap"><section><p class="kicker">Spanish &nbsp; / &nbsp; Beginner</p><h1>Speak a little<br><span>Spanish.</span></h1><canvas id="art" width="550" height="530" aria-label="Paco the parrot"></canvas><p id="message" aria-live="polite">¡Vamos! Let’s go.</p></section>
-<article class="panel"><div class="between"><b id="unit"></b><span id="position"></span></div><progress max="5" value="0"></progress><div id="quiz"></div></article></main>
+    <link rel="stylesheet" href="lunito.css" />
+  </head>
+  <body id="lunito">
+    <div class="port">
+      <a href="index.html#work">← Emon’s portfolio</a
+      ><button id="project-notes" aria-haspopup="dialog" aria-label="About Lunito">
+        <span>04 / 12 &nbsp; · &nbsp; </span>About<span> this project</span> ⓘ</button
+      ><a href="orriven.html">Next · Orriven →</a>
+    </div>
+    <header class="nav wrap">
+      <a href="#" class="brand">lunito<sup>★</sup></a>
+      <div class="row">
+        <button class="ghost" id="book">Wordbook <b id="saved">0</b></button
+        ><button class="ghost" id="lessons">Lessons</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section>
+        <p class="kicker">Spanish &nbsp; / &nbsp; Beginner</p>
+        <h1>Speak a little<br /><span>Spanish.</span></h1>
+        <canvas id="art" width="550" height="530" aria-label="Paco the parrot"></canvas>
+        <p id="message" aria-live="polite">¡Vamos! Let’s go.</p>
+      </section>
+      <article class="panel">
+        <div class="between"><b id="unit"></b><span id="position"></span></div>
+        <progress max="5" value="0"></progress>
+        <div id="quiz"></div>
+      </article>
+    </main>
 
-<footer class="wrap foot"><small>Lunito · Design concept by Md Emon Sarker</small><a href="index.html#work">All projects ↗</a></footer>
-<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
-<div id="status" role="status"></div>
-<script src="art.js"></script>
-<script src="common.js"></script>
-<script src="lunito.js"></script>
-</body></html>
+    <footer class="wrap foot">
+      <small>Lunito · Independent project by Md Emon Sarker</small
+      ><a href="index.html#work">All projects ↗</a>
+    </footer>
+    <template id="project-copy" data-title="Lunito"
+      ><div id="project-info">
+        <p class="project-kind">Spanish practice · Independent project</p>
+        <p>
+          Short lessons pair everyday Spanish phrases with immediate feedback. Save useful words to a
+          personal list and revisit a lesson to improve your score.
+        </p>
+        <strong>Character animation · Browser speech · Local storage</strong>
+        <p class="scope">
+          The wordbook stays on this device. Pronunciation depends on the voices installed in your browser.
+        </p>
+        <div class="project-actions">
+          <a
+            href="https://github.com/emonsarker591-creator/emonsarker591-creator.github.io/blob/main/lunito.js"
+            >View source ↗</a
+          ><a href="https://www.freelancer.com/u/emongd">Work with Emon ↗</a>
+        </div>
+      </div></template
+    >
+    <dialog id="sheet" aria-labelledby="sheettitle">
+      <button id="sheetclose" aria-label="Close">×</button>
+      <div id="sheetbody"></div>
+    </dialog>
+    <div id="status" role="status"></div>
+    <script src="art.js"></script>
+    <script src="common.js"></script>
+    <script src="lunito.js"></script>
+  </body>
+</html>

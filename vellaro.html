@@ -1,36 +1,173 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vellaro — Classic car restoration | Md Emon Sarker</title>
-<meta name="description" content="Inspect four restoration details and prepare a brief. An interactive project by Md Emon Sarker.">
-<link rel="canonical" href="https://emonsarker591-creator.github.io/vellaro.html">
-<link rel="icon" href="mark.png">
-<link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="base.css">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vellaro — Classic car restoration | Md Emon Sarker</title>
+    <meta
+      name="description"
+      content="Inspect four restoration details and prepare a brief. An interactive project by Md Emon Sarker." />
+    <link rel="canonical" href="https://emonsarker591-creator.github.io/vellaro.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vellaro — Classic car restoration | Md Emon Sarker" />
+    <meta
+      property="og:description"
+      content="Explore one car through its components. Each marker opens a matching detail, from the glass of a headlamp to the spokes of a wheel." />
+    <meta property="og:image" content="https://emonsarker591-creator.github.io/social.png" />
+    <meta property="og:url" content="https://emonsarker591-creator.github.io/vellaro.html" />
+    <link rel="icon" href="mark.png" />
+    <link rel="preload" href="DMSans.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="base.css" />
 
-<link rel="stylesheet" href="vellaro.css">
-</head>
-<body id="vellaro">
-<div class="port"><a href="index.html#work">← Emon’s portfolio</a><span>02 / 12 &nbsp; · &nbsp; Independent project</span><a href="ledgerly.html">Next · Ledgerly →</a></div>
-<header class="wrap nav"><a class="brand" href="#">V &nbsp; VELLARO</a><nav><a href="#archive">Restorations</a><a href="#workshop">Workshop</a><a href="#journal">Journal</a></nav><a href="#enquire" class="ghost">Start a build ↗</a></header>
-<main><section id="archive"><div class="title"><span class="kicker">Coachbuilt &nbsp; / &nbsp; Gran Turismo</span><h1>Rosso ’62</h1></div>
-<div class="bodywork"><img src="velour.webp" width="1448" height="1086" alt="Red 1962 coupé in the studio"><div id="points"></div></div>
-<div class="wrap between base"><span>Build 017</span><a href="#workshop">Explore the details ↓</a><button id="zoom" class="ghost">Full view ⤢</button></div></section>
-<section class="wrap block" id="workshop"><div class="between"><h2>In the workshop</h2><div class="row"><button class="ghost" id="back" aria-label="Previous component">←</button><button class="ghost" id="forward" aria-label="Next component">→</button></div></div>
-<div id="parts" class="pills"></div>
-<div class="grid2" id="component"><div id="crop" role="img"></div><div class="stack" aria-live="polite"><p class="kicker" id="partnum"></p><h2 id="part"></h2><p id="explain" class="sub"></p><dl id="details"></dl></div></div></section>
-<section id="journal"><div class="wrap block"><div class="grid2"><p class="kicker">Workshop journal &nbsp; / &nbsp; 017</p><div class="stack"><h2>What stays with the car?</h2><p class="sub">Before stripping a surface, we record its wear. The grain under the driver’s thumb, a casting mark inside the lamp and the seam along the rim all tell us what to keep.</p></div></div><div class="steps">
-<details open><summary>01 &nbsp; Document</summary><p>Catalogue major assemblies, photograph stampings and mark the original finish before dismantling.</p></details>
-<details><summary>02 &nbsp; Rebuild</summary><p>Work through the structure, mechanical assemblies and trim. Compare each finish with a retained sample.</p></details>
-<details><summary>03 &nbsp; Handover</summary><p>Bring together workshop notes, photographs and the maintenance schedule in a build record.</p></details></div></div></section>
-<section class="wrap block grid2" id="enquire"><div class="stack"><p class="kicker">Commission a restoration</p><h2>Tell us about<br>your car.</h2><p>Make a brief you can keep. Your details stay in this browser.</p></div><form><label>Make and model<input required maxlength="100" name="model" placeholder="1962 GT coupé"></label><div class="pair"><label>Year<input type="number" name="year" required min="1886" max="2026" value="1962"></label><label>Scope<select name="scope"><option>Full restoration</option><option>Mechanical</option><option>Coachwork</option><option>Interior</option></select></label></div><label>Condition and goals<textarea required maxlength="2000" name="goals" placeholder="What should be preserved?"></textarea></label><button class="ghost">Review brief →</button></form></section></main>
+    <link rel="stylesheet" href="vellaro.css" />
+  </head>
+  <body id="vellaro">
+    <div class="port">
+      <a href="index.html#work">← Emon’s portfolio</a
+      ><button id="project-notes" aria-haspopup="dialog" aria-label="About Vellaro">
+        <span>02 / 12 &nbsp; · &nbsp; </span>About<span> this project</span> ⓘ</button
+      ><a href="ledgerly.html">Next · Ledgerly →</a>
+    </div>
+    <header class="wrap nav">
+      <a class="brand" href="#">V &nbsp; VELLARO</a>
+      <nav>
+        <a href="#archive">Restorations</a><a href="#workshop">Workshop</a><a href="#journal">Journal</a>
+      </nav>
+      <a href="#enquire" class="ghost">Start a build ↗</a>
+    </header>
+    <main>
+      <section id="archive">
+        <div class="title">
+          <span class="kicker">Coachbuilt &nbsp; / &nbsp; Gran Turismo</span>
+          <h1>Rosso ’62</h1>
+        </div>
+        <div class="bodywork">
+          <img src="velour.webp" width="1448" height="1086" alt="Red 1962 coupé in the studio" />
+          <div id="points"></div>
+        </div>
+        <div class="wrap between base">
+          <span>Build 017</span><a href="#workshop">Explore the details ↓</a
+          ><button id="zoom" class="ghost">Full view ⤢</button>
+        </div>
+      </section>
+      <section class="wrap block" id="workshop">
+        <div class="between">
+          <h2>In the workshop</h2>
+          <div class="row">
+            <button class="ghost" id="back" aria-label="Previous component">←</button
+            ><button class="ghost" id="forward" aria-label="Next component">→</button>
+          </div>
+        </div>
+        <div id="parts" class="pills"></div>
+        <div class="grid2" id="component">
+          <div id="crop" role="img"></div>
+          <div class="stack" aria-live="polite">
+            <p class="kicker" id="partnum"></p>
+            <h2 id="part"></h2>
+            <p id="explain" class="sub"></p>
+            <dl id="details"></dl>
+          </div>
+        </div>
+      </section>
+      <section id="journal">
+        <div class="wrap block">
+          <div class="grid2">
+            <p class="kicker">Workshop journal &nbsp; / &nbsp; 017</p>
+            <div class="stack">
+              <h2>What stays with the car?</h2>
+              <p class="sub">
+                Before stripping a surface, we record its wear. The grain under the driver’s thumb, a
+                casting mark inside the lamp and the seam along the rim all tell us what to keep.
+              </p>
+            </div>
+          </div>
+          <div class="steps">
+            <details open>
+              <summary>01 &nbsp; Document</summary>
+              <p>
+                Catalogue major assemblies, photograph stampings and mark the original finish before
+                dismantling.
+              </p>
+            </details>
+            <details>
+              <summary>02 &nbsp; Rebuild</summary>
+              <p>
+                Work through the structure, mechanical assemblies and trim. Compare each finish with a
+                retained sample.
+              </p>
+            </details>
+            <details>
+              <summary>03 &nbsp; Handover</summary>
+              <p>
+                Bring together workshop notes, photographs and the maintenance schedule in a build record.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block grid2" id="enquire">
+        <div class="stack">
+          <p class="kicker">Commission a restoration</p>
+          <h2>Tell us about<br />your car.</h2>
+          <p>Make a brief you can keep. Your details stay in this browser.</p>
+        </div>
+        <form>
+          <label
+            >Make and model<input required maxlength="100" name="model" placeholder="1962 GT coupé"
+          /></label>
+          <div class="pair">
+            <label
+              >Year<input type="number" name="year" required min="1886" max="2026" value="1962" /></label
+            ><label
+              >Scope<select name="scope">
+                <option>Full restoration</option>
+                <option>Mechanical</option>
+                <option>Coachwork</option>
+                <option>Interior</option>
+              </select></label
+            >
+          </div>
+          <label
+            >Condition and goals<textarea
+              required
+              maxlength="2000"
+              name="goals"
+              placeholder="What should be preserved?"></textarea></label
+          ><button class="ghost">Review brief →</button>
+        </form>
+      </section>
+    </main>
 
-<footer class="wrap foot"><small>Vellaro · Design concept by Md Emon Sarker · Car imagery (AI-assisted)</small><a href="index.html#work">All projects ↗</a></footer>
-<dialog id="sheet" aria-labelledby="sheettitle"><button id="sheetclose" aria-label="Close">×</button><div id="sheetbody"></div></dialog>
-<div id="status" role="status"></div>
+    <footer class="wrap foot">
+      <small>Vellaro · Independent project by Md Emon Sarker · Car imagery (AI-assisted)</small
+      ><a href="index.html#work">All projects ↗</a>
+    </footer>
+    <template id="project-copy" data-title="Vellaro"
+      ><div id="project-info">
+        <p class="project-kind">Restoration archive · Independent project</p>
+        <p>
+          Explore one car through its components. Each marker opens a matching detail, from the glass of a
+          headlamp to the spokes of a wheel.
+        </p>
+        <strong>Art direction · Responsive hotspots · Forms</strong>
+        <p class="scope">
+          Build a private restoration brief and download it. The car imagery is AI-assisted.
+        </p>
+        <div class="project-actions">
+          <a
+            href="https://github.com/emonsarker591-creator/emonsarker591-creator.github.io/blob/main/vellaro.js"
+            >View source ↗</a
+          ><a href="https://www.freelancer.com/u/emongd">Work with Emon ↗</a>
+        </div>
+      </div></template
+    >
+    <dialog id="sheet" aria-labelledby="sheettitle">
+      <button id="sheetclose" aria-label="Close">×</button>
+      <div id="sheetbody"></div>
+    </dialog>
+    <div id="status" role="status"></div>
 
-<script src="common.js"></script>
-<script src="vellaro.js"></script>
-</body></html>
+    <script src="common.js"></script>
+    <script src="vellaro.js"></script>
+  </body>
+</html>

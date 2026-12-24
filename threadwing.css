@@ -1,13 +1,91 @@
-
-:root{--bg:#eaf2ff;--ink:#172951;--accent:#142f67;--paper:#fff}
-.workspace{background-color:#e5eeff;background-image:radial-gradient(#b7c9ec 1.2px,transparent 1.2px);background-size:21px 21px}
-#art{height:clamp(365px,60vh,860px)}
-.transport{background:white;padding:14px 20px;border-radius:18px;width:min(100%,660px);margin:auto}
-.transport .btn{min-height:38px;padding:9px 14px;font-size:14px}#counter{font-size:15px;font-weight:700}
-#speed{width:75px;padding:6px}
-.thread{display:grid;grid-template-columns:auto 40px 1fr auto;align-items:center;gap:13px;padding:14px 0;border-bottom:1px solid var(--line)}
-.thread input[type=color]{padding:0;background:transparent;border:none;height:38px;cursor:pointer;min-width:34px}
-.thread b{font-size:14px}.thread.active{box-shadow:inset 3px 0 var(--accent);padding-left:10px;background:#eff5ff}
-#deg{min-width:40px;text-align:right}
-@media(max-width:760px){.brand{font-size:21px}.nav .row{gap:4px}.nav .row button{padding:8px;font-size:12px}.transport{padding:10px}#counter{font-size:12px}.transport .btn{font-size:12px;padding:7px 10px}#speed{width:65px;font-size:13px}#art{height:42vh}}
-
+:root {
+  --bg: #eaf2ff;
+  --ink: #172951;
+  --accent: #142f67;
+  --paper: #fff;
+}
+.workspace {
+  background-color: #e5eeff;
+  background-image: radial-gradient(#b7c9ec 1.2px, transparent 1.2px);
+  background-size: 21px 21px;
+}
+#art {
+  height: clamp(365px, 60vh, 860px);
+}
+.transport {
+  background: white;
+  padding: 14px 20px;
+  border-radius: 18px;
+  width: min(100%, 660px);
+  margin: auto;
+}
+.transport .btn {
+  min-height: 38px;
+  padding: 9px 14px;
+  font-size: 14px;
+}
+#counter {
+  font-size: 15px;
+  font-weight: 700;
+}
+#speed {
+  width: 75px;
+  padding: 6px;
+}
+.thread {
+  display: grid;
+  grid-template-columns: auto 40px 1fr auto;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.thread input[type='color'] {
+  padding: 0;
+  background: transparent;
+  border: none;
+  height: 38px;
+  cursor: pointer;
+  min-width: 34px;
+}
+.thread b {
+  font-size: 14px;
+}
+.thread.active {
+  box-shadow: inset 3px 0 var(--accent);
+  padding-left: 10px;
+  background: #eff5ff;
+}
+#deg {
+  min-width: 40px;
+  text-align: right;
+}
+@media (max-width: 760px) {
+  .brand {
+    font-size: 21px;
+  }
+  .nav .row {
+    gap: 4px;
+  }
+  .nav .row button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .transport {
+    padding: 10px;
+  }
+  #counter {
+    font-size: 12px;
+  }
+  .transport .btn {
+    font-size: 12px;
+    padding: 7px 10px;
+  }
+  #speed {
+    width: 65px;
+    font-size: 13px;
+  }
+  #art {
+    height: 42vh;
+  }
+}
