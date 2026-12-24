@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halvorne: consulting for growing companies</title>
+<meta name="description" content="Halvorne is a business consulting website with a photo slider, scroll animations, project stories, pricing and a call planner. A concept by Md Emon Sarker.">
+<meta property="og:title" content="Halvorne: consulting for growing companies">
+<meta property="og:image" content="https://emonsarker591-creator.github.io/shots/halvorne.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="../assets/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero-1.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#services">Skip to services</a>
+<header id="head"><div class="in">
+  <a class="logo" href="#top"><i></i>Halvorne</a>
+  <nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#team">Team</a><a href="#pricing">Pricing</a><a href="#insights">Insights</a></nav>
+  <a class="btn" href="#contact"><span>Book a call</span><b></b></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+</div></header>
+
+<main id="top">
+  <section class="hero" aria-roledescription="carousel" aria-label="Introduction"><div class="frame">
+    <div id="slides"></div>
+    <div class="copy"><h1 id="h-title" aria-live="polite"></h1><p id="h-text"></p><a class="btn" id="h-link" href="#contact"><span></span><b></b></a></div>
+    <div class="pick" id="pick" role="group" aria-label="Choose a slide"></div>
+    <button id="hold" aria-pressed="false">Pause</button>
+  </div></section>
+
+  <section class="clients" aria-label="Clients"><div class="run"><ul id="clients"></ul></div></section>
+
+  <section class="about wrap" id="about" aria-labelledby="a-h">
+    <figure class="par"><img src="img/about.webp" width="1024" height="1536" alt="Three consultants sketching on large sheets of paper around a wooden table" loading="lazy"></figure>
+    <div><h2 class="fill" id="a-h">We work inside your company, next to your people, until the numbers move and your team can keep them moving without us.</h2>
+      <dl id="figures"><div><dt>companies helped since 2009</dt><dd data-n="312">312</dd></div><div><dt>of clients come back for a second project</dt><dd data-n="84" data-s="%">84%</dd></div><div><dt>average time to the first result</dt><dd data-n="7" data-s=" weeks">7 weeks</dd></div></dl>
+      <a class="link" href="#team">Meet the people</a></div>
+  </section>
+
+  <section class="dark services" id="services" aria-labelledby="s-h"><div class="wrap cols">
+    <div class="side"><h2 class="rise" id="s-h">What we fix, and how</h2><p class="rise">Most companies call us about one of these four things. Usually it turns out to be two.</p><a class="btn rise" href="#contact"><span>Talk it through</span><b></b></a></div>
+    <div id="cards"></div>
+  </div></section>
+
+  <section class="work" id="work" aria-labelledby="w-h"><div class="pin"><div class="top wrap"><h2 id="w-h">Work you can walk into</h2><div class="nav"><button class="arr" id="w-prev" aria-label="Previous project"></button><button class="arr n" id="w-next" aria-label="Next project"></button></div></div><div id="rail"></div></div></section>
+
+  <section class="how wrap" aria-labelledby="p-h"><h2 class="rise" id="p-h">Twelve weeks, start to finish</h2><div class="road"><i id="road"></i><ol id="steps"></ol></div></section>
+
+  <section class="voice" aria-labelledby="v-h"><div class="vwrap"><figure class="par"><img src="img/work-bakery.webp" width="1536" height="1024" alt="A bakery owner in an orange apron behind her counter" loading="lazy"></figure><div class="box"><h2 class="vh" id="v-h">What clients say</h2><blockquote id="quote" aria-live="polite"></blockquote><p id="q-who"></p><div class="nav"><button class="arr" id="q-prev" aria-label="Previous quote"></button><button class="arr n" id="q-next" aria-label="Next quote"></button></div></div></div></section>
+
+  <section class="team wrap" id="team" aria-labelledby="t-h"><div class="top"><h2 class="rise" id="t-h">The people who turn up</h2><p class="rise">No juniors sent in after the contract is signed. These four lead every project themselves.</p></div><div id="people"></div></section>
+
+  <section class="pricing" id="pricing" aria-labelledby="c-h"><div class="wrap"><div class="top"><h2 class="rise" id="c-h">Clear prices, no day rates</h2><div class="seg" id="terms" role="group" aria-label="Payment"><button data-t="0" aria-pressed="true">Pay monthly</button><button data-t="1" aria-pressed="false">Pay up front, save 10%</button></div></div><div id="plans"></div></div></section>
+
+  <section class="insights wrap" id="insights" aria-labelledby="i-h"><h2 class="rise" id="i-h">Notes from the field</h2><div id="posts"></div></section>
+
+  <section class="contact" id="contact" aria-labelledby="k-h"><div class="cframe"><div class="ctext"><h2 id="k-h">Thirty minutes, no slides</h2><p>Tell us what is stuck. A partner calls you back, and you get an honest answer on whether we can help.</p><p class="place">Halvorne Partners<br>48 Quayside, Port Ellin<br><a href="tel:+15550168">555 0168</a></p></div>
+    <form id="form"><label>Your name<input id="f-name" required autocomplete="name"></label><label>Work email<input id="f-mail" type="email" required autocomplete="email"></label><fieldset><legend>What is it about?</legend><div class="chips" id="topics"></div></fieldset><fieldset><legend>When should we call?</legend><div class="chips" id="days"></div><div class="chips" id="hours"></div></fieldset><button class="btn"><span id="f-go">Ask for a call</span><b></b></button><p id="f-note" role="status" tabindex="-1"></p></form></div></section>
+</main>
+
+<footer class="dark"><div class="big" aria-hidden="true"><div id="big"></div></div><div class="wrap feet"><div><a class="logo" href="#top"><i></i>Halvorne</a><p>Consulting for companies that are growing faster than their habits.</p></div><nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav><p class="note">Halvorne is a made-up company. Its clients, people, results and prices are samples, and the photos were made with AI. Designed and built by Md Emon Sarker. <a href="../">See more work</a></p></div></footer>
+
+<dialog id="page" aria-labelledby="pg-h"><button id="pg-x" aria-label="Close"></button><article id="pg"></article></dialog>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
