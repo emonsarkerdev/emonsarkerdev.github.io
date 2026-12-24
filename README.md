@@ -8,6 +8,7 @@ This is the code behind [my portfolio](https://emonsarker591-creator.github.io/)
 
 | Category | Project | What it does |
 | --- | --- | --- |
+| Websites | [Fairlatch](https://emonsarker591-creator.github.io/realestate-fairlatch/) | Real estate website with a 3D town map, search, 3D floor plans with moving sunlight, cost calculators and visit booking. [Code](realestate-fairlatch) |
 | Websites | [Northspan](https://emonsarker591-creator.github.io/corporate-northspan/) | Corporate website for an engineering company, with an animated opening scene, projects, services, open roles and a brief form. [Code](corporate-northspan) |
 | Websites | [Duskwell](https://emonsarker591-creator.github.io/ecommerce-duskwell/) | Online lamp store with a room you can light, search and filters, basket and a three-step checkout. [Code](ecommerce-duskwell) |
 | Web apps | [Ledgerly](https://emonsarker591-creator.github.io/ledgerly/) | Billing for a small studio: invoices with a live preview, clients, expenses and yearly reports. [Code](ledgerly) |
@@ -22,7 +23,7 @@ The code for the websites and web apps is in this repository. The Windows progra
 
 ## How the websites are built
 
-Plain HTML, CSS and JavaScript, with no framework and no build step. Download the repository and open `index.html` in a browser to run it. Northspan and Duskwell are concepts for a made-up company and store, and Duskwell orders are samples. What you type into the sites and apps stays in your browser.
+Plain HTML, CSS and JavaScript, with no framework and no build step. Download the repository and open `index.html` in a browser to run it. Fairlatch, Northspan and Duskwell are concepts for a made-up agency, company and store, and their bookings and orders are samples. What you type into the sites and apps stays in your browser.
 
 ## Credits
 
