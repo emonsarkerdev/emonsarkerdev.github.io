@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duskwell: lamps for the good hours</title>
+<meta name="description" content="Duskwell is an online lamp store: switch the lamps on in a real-looking room, filter the collection, and check out. A store concept by Md Emon Sarker.">
+<meta property="og:title" content="Duskwell: lamps for the good hours">
+<meta property="og:image" content="https://emonsarker591-creator.github.io/shots/duskwell.jpg">
+<link rel="icon" href="../mark.png">
+<link rel="preload" href="../assets/Bodoni45.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('duskwell-lights')==='off')document.documentElement.dataset.lights='off'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the lamps</a>
+<header id="head">
+  <a class="logo" href="#top">Duskwell</a>
+  <nav aria-label="Main"><a href="#shop">Lamps</a><a href="#bright">Find your brightness</a><a href="#repair">Spare parts</a><a href="#help">Delivery and returns</a></nav>
+  <div class="tools"><button id="saved" aria-pressed="false">Saved <b>0</b></button><button id="bag">Basket <b>0</b></button>
+    <button id="cord" aria-pressed="false"><span id="cordtext">Lights off</span><svg viewBox="0 0 24 92" aria-hidden="true"><path d="M12 0v70" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="79" r="10" fill="#f3b61f"/></svg></button></div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="A room lit by five lamps">
+    <div class="room"><img id="poster" src="img/room.webp" width="1600" height="900" alt="A red living room with a blue sofa, lit by five lamps"><canvas id="room" aria-hidden="true"></canvas><div id="spots"></div></div>
+    <div class="say"><h1>Lamps for the good hours</h1><p>Go on, touch one.</p></div>
+    <div class="desk"><div id="switches" role="group" aria-label="Lamps in this room"></div><label class="day" for="day">Daylight<input id="day" type="range" min="0" max="100" value="100"></label><button class="btn" id="roomset"></button></div>
+  </section>
+
+  <section id="shop" aria-labelledby="shop-h">
+    <div class="shophead"><h2 id="shop-h">The lamps</h2><label class="find" for="q"><span class="vh">Search lamps</span><input id="q" type="search" placeholder="Search by name, room or material"></label></div>
+    <div class="filters"><div id="types" role="group" aria-label="Lamp type"></div><label for="max">Up to <output id="maxv"></output><input id="max" type="range" min="80" max="420" step="10" value="420"></label><label for="sort">Sort<select id="sort"><option value="0">Our order</option><option value="1">Price, low to high</option><option value="2">Price, high to low</option><option value="3">Brightest first</option></select></label></div>
+    <p id="count" role="status"></p>
+    <div id="grid"></div>
+  </section>
+
+  <section id="bright" aria-labelledby="bright-h">
+    <div class="ask"><h2 id="bright-h">How much light do you need?</h2>
+      <label for="size"><span>Room size <output id="sizev"></output></span><input id="size" type="range" min="6" max="45" value="18"></label>
+      <fieldset><legend>Mostly for</legend><div class="chips" id="uses"></div></fieldset>
+      <fieldset><legend>Your walls are</legend><div class="chips" id="walls"></div></fieldset></div>
+    <div class="answer" aria-live="polite" id="answer"></div>
+  </section>
+
+  <section id="repair" aria-labelledby="rep-h">
+    <div class="exploded"><img src="img/parts.webp" width="900" height="1200" alt="The Pip lamp taken apart: glass shade, bulb, socket and steel base" loading="lazy"></div>
+    <div class="parts"><h2 id="rep-h">Four parts and one screw</h2><p>Break the glass and you buy the glass, not a new lamp. Every Duskwell lamp comes apart with the coin in your pocket.</p><ul id="parts"></ul></div>
+  </section>
+
+  <section id="help" aria-labelledby="help-h">
+    <h2 id="help-h">Before you order</h2>
+    <div class="faq">
+      <details open><summary>What does delivery cost?</summary><p>Standard delivery is $12 and takes three to five working days. It is free when your lamps come to $250 or more. Next-day delivery is $24.</p></details>
+      <details><summary>Can I send a lamp back?</summary><p>Yes. Live with it for 60 evenings. If it is wrong for the room, send it back in the same box and we return the full price.</p></details>
+      <details><summary>Will it work with my sockets?</summary><p>Choose your country at checkout and the right plug is fitted before we pack it. Ceiling and wall lamps come with a mounting plate and a paper template.</p></details>
+      <details><summary>Which bulb goes in?</summary><p>All lamps take a standard E27 bulb except Halo and Tote, which have their own light source. A warm 2700 K bulb is in the box.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><div class="ftop"><p>Good light, late into the evening.</p><nav aria-label="Footer"><a href="#shop">Lamps</a><a href="#bright">Find your brightness</a><a href="#repair">Spare parts</a><a href="#help">Delivery and returns</a></nav><p>Duskwell is a made-up store. Its lamps were modelled and rendered for this concept by <a href="../index.html">Md Emon Sarker</a>. Orders are samples: nothing is charged or sent.</p></div><div class="word" aria-hidden="true">Duskwell</div></footer>
+
+<dialog id="lamp" aria-labelledby="lamp-h"></dialog>
+<dialog id="basket" aria-labelledby="bag-h"></dialog>
+<dialog id="pay" aria-labelledby="pay-h"></dialog>
+<div id="note" role="status" aria-live="polite"></div>
+<script src="shop.js"></script>
+</body>
+</html>
